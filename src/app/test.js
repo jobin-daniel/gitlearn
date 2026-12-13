@@ -1,3 +1,3 @@
-export function helloWorld(name = "World") {
+export function helloWorld(name = "Poncy") {
   return `Hello, ${name}!`;
 }
